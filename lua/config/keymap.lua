@@ -86,7 +86,7 @@ map("n", "<leader>w", "<cmd>update<CR>")
 map("n", "<leader>q", "<cmd>q<CR>")
 map({ "n", "v" }, "<leader>n", ":norm")
 map("n", "<leader>W", ":set wrap!<CR>", { desc = "toggle wrap" })
-map("n", "<leader>S", ":%s/")
+map({ "n", "v" }, "<leader>S", ":%s/")
 map("n", "<leader>R", ":so %<CR>")                             -- reload neovim config
 map("n", "<Esc>", "<cmd>noh<CR>")                              -- clear search highlights
 map('n', '<leader>vs', '<cmd>vsplit<CR> <cmd>bnext<CR>')       -- ver split + open next buffer
@@ -99,3 +99,5 @@ map("n", "<C-u>", "<C-u>zz")
 map("n", "<C-d>", "<C-d>zz")
 map("n", "<C-i>", "<C-i>zz")
 map("n", "<C-o>", "<C-o>zz")
+map("n", "]]", "]]zz", { noremap = true })
+map("n", "[[", "[[zz", { noremap = true })
