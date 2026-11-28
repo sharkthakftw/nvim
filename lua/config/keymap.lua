@@ -70,11 +70,11 @@ map("n", "<leader>sr", ":Telescope oldfiles<CR>", { desc = "[S]earch [R]ecent" }
 map("n", "<leader>sw", ":Telescope grep_string<CR>", { desc = "[S]earch Current [W]ord" })
 
 -- obsidian keymaps
-map("n", "<leader>oo", ":ObsidianQuickSwitch<CR>", { desc = "Obsidian Quick Switch" })
-map("n", "<leader>of", ":ObsidianFollowLink<CR>", { desc = "Obsidian open link" })
-map("n", "<leader>os", ":ObsidianSearch<CR>", { desc = "Obsidian search" })
-map("n", "<leader>ol", ":ObsidianLinks<CR>", { desc = "Obsidian links in current buffer" })
-map("n", "<leader>opi", ":ObsidianPasteImg<CR>", { desc = "Obsidian paste image" })
+map("n", "<leader>oo", "<cmd>Obsidian quick_switch<CR>", { desc = "Obsidian Quick Switch" })
+map("n", "<leader>of", "<cmd>Obsidian follow_link<CR>", { desc = "Obsidian open link" })
+map("n", "<leader>os", "<cmd>Obsidian search<CR>", { desc = "Obsidian search" })
+map("n", "<leader>ol", "<cmd>Obsidian links<CR>", { desc = "Obsidian links in current buffer" })
+map("n", "<leader>opi", "<cmd>Obsidian paste_img<CR>", { desc = "Obsidian paste image" })
 
 -- lazygit
 map("n", "<leader>lg", "<cmd>LazyGit<CR>", { desc = "lazygit" })

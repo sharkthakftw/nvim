@@ -1,7 +1,6 @@
 return {
     { "nvim-lua/plenary.nvim",       lazy = true },
     { "nvim-tree/nvim-web-devicons", lazy = true },
-    { "cohama/lexima.vim" },
     {
         "folke/which-key.nvim",
         event = "VimEnter",

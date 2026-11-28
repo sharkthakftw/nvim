@@ -1,24 +1,20 @@
 return {
-    "epwalsh/obsidian.nvim",
+    "obsidian-nvim/obsidian.nvim",
     version = "*",
-    lazy = false,
+    lazy = true,
     ft = "markdown",
+    cmd = "Obsidian",
     dependencies = {
         "nvim-lua/plenary.nvim",
     },
     opts = {
-        ui = { enable = false },
-        dir = "~/Obsidian/",
-        disable_frontmatter = true,
-        attachments = { img_folder = "Attachments" },
-        completion = {
-            nvim_cmp = true,
-            min_chars = 2,
+        legacy_commands = false,
+        workspaces = {
+            { name = "obsidian", path = "~/Obsidian" },
         },
-
-        follow_url_func = function(url)
-            vim.fn.jobstart({ "xdg-open", url })
-        end,
+        ui = { enable = false },
+        frontmatter = { enabled = false },
+        attachments = { folder = "Attachments" },
 
         hl_groups = {
             ObsidianTodo = { bold = true, fg = "#d37838" },

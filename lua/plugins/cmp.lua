@@ -27,7 +27,6 @@ return {
                 }),
                 sources = cmp.config.sources({
                     { name = "nvim_lsp" },
-                    { name = "obsidian" },
                     { name = "buffer" },
                     { name = "path" },
                 }),
