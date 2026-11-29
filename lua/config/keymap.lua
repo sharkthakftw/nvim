@@ -91,7 +91,6 @@ map({ "n", "v" }, "<leader>S", ":%s/")
 map("n", "<leader>R", ":so %<CR>")                             -- reload neovim config
 map("n", "<Esc>", "<cmd>noh<CR>")                              -- clear search highlights
 map('n', '<leader>vs', '<cmd>vsplit<CR> <cmd>bnext<CR>')       -- ver split + open next buffer
-map("n", "<leader>f", vim.lsp.buf.format, { desc = "format" }) -- format
 
 map("n", "H", "^")
 map("n", "L", "g_")
