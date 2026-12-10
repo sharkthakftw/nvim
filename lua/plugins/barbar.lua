@@ -7,12 +7,12 @@ return {
         },
         init = function() vim.g.barbar_auto_setup = false end,
         opts = {
-            animation = true,
+            animation = false,
             tabpages = true,
             clickable = true,
             insert_at_end = true,
             semantic_letters = true,
         },
-        version = "^1.0.0",
+        version = false,
     },
 }

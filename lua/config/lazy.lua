@@ -1,7 +1,7 @@
 require("lazy").setup({
-    { import = "plugins" },
-    { dir = vim.fn.expand("~/Projects/wikid.nvim"), cmd = { "Wikid", "WikidToggle" } },
+    spec = {
+        { import = "plugins" },
+    },
 
     install = { colorscheme = { "camellia" } },
-    lockfile = false,
 })
